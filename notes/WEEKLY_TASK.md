@@ -25,7 +25,9 @@ app is built, tested, and shipped.
     `levels`.
   - **Worksheet photos:** note the lesson, the skill, and her mistakes.
   - **Deb's notes:** anything she observed.
-- If the inbox is empty, use the latest snapshot and say so.
+- If the inbox is empty, use the latest snapshot and say so. In the PROGRESS.md
+  and PR, remind Deb how to restart: a short iPad session, then "Copy progress
+  code" in the grown-up view into inbox/.
 
 ## 3. Update the long-term progress report
 
