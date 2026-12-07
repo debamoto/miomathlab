@@ -74,3 +74,10 @@ the explanation to `miomathlab-progress/NEEDS-DEB.md`.
 
 GitHub Pages sometimes leaves the deploy job stuck on "waiting" and it can't be
 cancelled or re-run. Merging any new commit to main starts a fresh deploy.
+
+## 7. If no data has arrived for several weeks
+
+If the inbox has been empty for 3+ weeks, don't change the app. Note it in
+PROGRESS.md, open one small draft PR saying so, and say in the PR that older
+no-data drafts can be closed unmerged. Deb only needs to send one progress code
+to restart the cycle.
